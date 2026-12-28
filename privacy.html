@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PocketLedger</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f14;
+        --card: #121821;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #10b981;
+        --border: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .back { display: inline-block; color: var(--accent); text-decoration: none; margin-bottom: 16px; font-weight: 500; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--muted); margin: 0 0 10px; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">← PocketLedger Legal</a>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: PocketLedger · Developer: Sheeraz Ahmed · Last Updated: December 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Local-First Storage</h2>
+      <p>Your expenses, budgets, bills, preferences, and receipt photos are stored locally on your device using an on-device SQLite database. If you use PocketLedger in Guest mode without signing in, your financial records stay solely on your device and are not uploaded to our servers.</p>
+    </section>
+
+    <section>
+      <h2>2. Optional Cloud Sync (Supabase RLS)</h2>
+      <p>If you choose to create an account or sign in (for example, using Email or Google Sign-In) to enable cloud sync, your account email, user ID, and financial records are transmitted securely over HTTPS/TLS and stored in Supabase. PostgreSQL Row-Level Security (RLS) ensures that only your authenticated account can read or modify your synced data.</p>
+    </section>
+
+    <section>
+      <h2>3. Permissions</h2>
+      <p>PocketLedger only requests permissions needed for features you choose to use:</p>
+      <ul>
+        <li><strong>Photos / Media (Optional):</strong> Used only when you attach a receipt photo to an expense for your personal records and optional backup.</li>
+        <li><strong>Notifications (Optional):</strong> Used to send local bill reminders and expense alerts you configure.</li>
+        <li><strong>Biometric / Device Lock (Optional):</strong> Handled directly by your operating system to protect access to the app. PocketLedger never receives or stores your biometric data.</li>
+      </ul>
+      <p>We do not request access to your contacts, location, SMS, or call logs.</p>
+    </section>
+
+    <section>
+      <h2>4. No Ads or Data Selling</h2>
+      <p>PocketLedger does not display third-party advertisements, does not sell your personal information, and does not share your financial data with data brokers or marketing networks.</p>
+    </section>
+
+    <section>
+      <h2 id="deletion">5. Account &amp; Data Deletion</h2>
+      <p>You can permanently delete your local data and synced cloud account at any time directly inside the app:</p>
+      <ul>
+        <li>Open <strong>PocketLedger</strong> and go to <strong>Settings → Security &amp; Privacy → Delete Account &amp; Data</strong>.</li>
+        <li>Confirm the deletion to erase your local database and, if signed in, permanently delete your cloud account and synced records.</li>
+      </ul>
+      <p>If you have already uninstalled the app or cannot access your device, you can request account and data deletion by emailing <a href="mailto:pocketledgerhq@gmail.com">pocketledgerhq@gmail.com</a> from your registered email address with the subject line <strong>"Account Deletion Request — PocketLedger"</strong>. Verified requests are processed within <strong>7 days</strong>.</p>
+    </section>
+
+    <section>
+      <h2>6. Not Financial Advice</h2>
+      <p>PocketLedger is a personal expense-tracking and budgeting utility. Nothing in the app constitutes financial, tax, investment, or legal advice.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>If you have any questions about this Privacy Policy or how your data is handled, contact Sheeraz Ahmed at <a href="mailto:pocketledgerhq@gmail.com">pocketledgerhq@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <a href="terms.html">Terms of Service</a> · © 2026 PocketLedger (Sheeraz Ahmed)
+    </footer>
+  </div>
+</body>
+</html>
