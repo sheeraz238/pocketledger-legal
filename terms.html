@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — PocketLedger</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f14;
+        --card: #121821;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #10b981;
+        --border: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .back { display: inline-block; color: var(--accent); text-decoration: none; margin-bottom: 16px; font-weight: 500; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p { color: var(--muted); margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">← PocketLedger Legal</a>
+    <header>
+      <h1>Terms of Service</h1>
+      <p class="meta">App: PocketLedger · Developer: Sheeraz Ahmed · Last Updated: December 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Local-First Storage</h2>
+      <p>PocketLedger stores your records locally on your device so you can track expenses, budgets, and bills offline. You are responsible for maintaining access to your device and backups if you choose not to enable cloud sync.</p>
+    </section>
+
+    <section>
+      <h2>2. Optional Cloud Sync (Supabase RLS)</h2>
+      <p>When you sign in to enable cloud sync, you agree to provide accurate account information and keep your login credentials secure. We use Row-Level Security (RLS) to isolate your synced data to your authenticated account.</p>
+    </section>
+
+    <section>
+      <h2>3. Permissions</h2>
+      <p>You grant PocketLedger only the optional permissions you choose to enable—such as Photos/Media for receipt attachments, Notifications for bill reminders, and OS-level biometric lock for app security.</p>
+    </section>
+
+    <section>
+      <h2>4. No Ads or Data Selling</h2>
+      <p>We do not sell your personal data or display third-party ads. You retain ownership of all expense records, budgets, and receipts you create in PocketLedger.</p>
+    </section>
+
+    <section>
+      <h2>5. Account &amp; Data Deletion</h2>
+      <p>You may stop using PocketLedger and delete your local and cloud data at any time via <strong>Settings → Security &amp; Privacy → Delete Account &amp; Data</strong>, or by emailing <a href="mailto:pocketledgerhq@gmail.com">pocketledgerhq@gmail.com</a>. See our <a href="privacy.html#deletion">Privacy Policy</a> for full details.</p>
+    </section>
+
+    <section>
+      <h2>6. Not Financial Advice</h2>
+      <p>PocketLedger is provided "as is" as a personal tracking tool. We are not liable for financial decisions, calculation discrepancies, or data loss resulting from device failure, OS resets, or misuse of the app.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>For questions about these Terms of Service, contact Sheeraz Ahmed at <a href="mailto:pocketledgerhq@gmail.com">pocketledgerhq@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a> · © 2026 PocketLedger (Sheeraz Ahmed)
+    </footer>
+  </div>
+</body>
+</html>
