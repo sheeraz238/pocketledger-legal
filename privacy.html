@@ -62,7 +62,7 @@
     <a class="back" href="index.html">← PocketLedger Legal</a>
     <header>
       <h1>Privacy Policy</h1>
-      <p class="meta">App: PocketLedger · Developer: Sheeraz Ahmed · Last Updated: January 2027</p>
+      <p class="meta">App: PocketLedger · Developer: Sheeraz Ahmed · Last Updated: January 2, 2027</p>
     </header>
 
     <section>
@@ -88,16 +88,10 @@
     </section>
 
     <section>
-      <h2>4. Voice Commands &amp; Microphone Access</h2>
-      <p>
-        PocketLedger requests microphone access only when you tap the voice command
-        button. Audio is processed solely to convert your speech into text for logging
-        expenses, income, or recurring bills and exporting CSV reports. PocketLedger
-        does not record, store, or permanently retain raw audio files. On-device speech
-        recognition services provided by your operating system may process audio
-        according to their respective privacy policies. To enforce the free trial
-        limit, the app stores only a local usage counter on your device.
-      </p>
+      <h2>4. Voice Commands, Microphone Access &amp; Cloud Parsing</h2>
+      <p>PocketLedger requests microphone access only when you tap the voice command button. Audio is converted to text using your operating system's speech recognition service, which may process audio according to your OS provider's privacy policy. PocketLedger does not record, store, or permanently retain raw audio files.</p>
+      <p>Simple commands (such as basic English entries) are parsed locally on your device without leaving your phone. For complex, multi-item, or non-English/code-switched commands, only the resulting <strong>text transcript</strong> and minimal parsing context (selected locale, default currency, reference date, and category names) are sent securely over HTTPS/TLS to our Supabase Edge Function. That function uses third-party AI parsing providers (<strong>Groq</strong>, with <strong>Google Gemini</strong> as a fallback) solely to extract structured transaction details. Your account email and existing financial records are not sent to these providers.</p>
+      <p>PocketLedger does not permanently store voice transcripts on its servers. Basic IP-based rate limiting may be applied to prevent abuse, including in Guest mode, and a local usage counter is stored on your device to track the free voice command limit.</p>
     </section>
 
     <section>
